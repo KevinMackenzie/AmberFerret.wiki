@@ -1,0 +1,3 @@
+#February 2nd, 2017
+Looking more into the MVVM vs MVC pattern it would be valuable to have the main library contain 0 rendering components and have a separate library for rendering that extends things like resource loading and management for graphic purposes.  This will subscribe to the controller and the V & VM (view-model) part will be in the graphic library. 
+http://stackoverflow.com/questions/17667888/what-is-the-real-purpose-of-viewmodel-in-mvvm
